@@ -127,10 +127,7 @@ set BLANK_PASSWORDS true
 ## OUTPUT:
 
 <img width="833" height="751" alt="image" src="https://github.com/user-attachments/assets/e8654586-8d91-41f5-b17b-6629f3ecfffb" />
-## RESULT:
 
-
-Thus, Metasploit for reconnaissance in pentesting is successfully completed.
 
 
 
